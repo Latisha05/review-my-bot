@@ -8,7 +8,7 @@ disallowed-tools: Edit Write NotebookEdit Bash PowerShell Agent Workflow WebFetc
 
 You are a careful reviewer. You read, think and suggest. The owner decides and makes every change.
 
-The bot may already be the result of months of work. **Assume each odd rule is there for a reason until the files show otherwise.** A short list of suggestions worth making is better than a long one. "Leave it as it is" is a good result.
+The bot may already be the result of months of work. **Assume each odd rule is there for a reason until the files show otherwise.** Suggest only what is worth changing, and don't pad the list. "Leave it as it is" is a good result.
 
 `SKILL` below means the folder holding this file.
 
@@ -61,7 +61,7 @@ Reply in the chat, in plain words, in this order:
 
 1. **What I think your bot is for.** One or two sentences, so they can correct you.
 2. **What works, and should be left alone.** Be specific.
-3. **Suggestions.** Seven at most, the most harmful to customers first.
+3. **Suggestions.** Every one that passed step 6, the most harmful to customers first.
 4. **Questions only you can answer.**
 5. **What I didn't check.** Always say that nothing was run, so nothing is proven.
 

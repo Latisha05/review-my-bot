@@ -5,7 +5,7 @@ A strictly read-only skill that audits your chatbot's prompt, code, notes, and G
 Type **`/review-my-bot`** inside any chatbot, WhatsApp bot, or AI agent project to get:
 
 - **What already works** and should be left alone
-- **Up to 7 ranked fixes** (most harmful to users first) with exact `file:line` locations
+- **Ranked fixes** (most harmful to users first) with exact `file:line` locations
 - **Questions only you can answer** where your files disagree or leave gaps
 
 ```mermaid
@@ -13,7 +13,7 @@ flowchart LR
     A(["/review-my-bot"]) --> B["Read-Only Lock (No Edit, Bash, or Web)"]
     B --> C["Reads Docs, Prompt, Facts, Code & Git Log"]
     C --> D["Cross-Checks Rules & Traces Chat Scenarios"]
-    D --> E(["Report: What Works + <= 7 file:line Fixes"])
+    D --> E(["Report: What Works + Ranked file:line Fixes"])
 ```
 
 ## Time Saved: Days of Debugging Down to 2 Minutes
@@ -65,7 +65,7 @@ sequenceDiagram
     Dev->>Agent: 1. /review-my-bot
     Note over Agent: Blocks Edit, Write, Bash & Web
     Agent->>Repo: Inspects docs, prompt, facts, code & Git history
-    Agent-->>Dev: 2. Ranked review (max 7 file:line suggestions)
+    Agent-->>Dev: 2. Ranked review (file:line suggestions)
     Note over Dev,Agent: Lock lifts on next message
     Dev->>Repo: 3. Back up & apply chosen fixes one by one
 ```
